@@ -1,0 +1,5 @@
+# Labels stock keeps in its system_ext policy, for the hardware and apps this build ships.
+
+# These two come from stock's newer AOSP base, which ours predates. vendor_init sets both.
+
+# Two properties the platform policy here doesn't label

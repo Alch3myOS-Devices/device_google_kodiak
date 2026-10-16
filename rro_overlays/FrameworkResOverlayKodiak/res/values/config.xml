@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PixelQualifiedNetworksService (proprietary-files.txt) is com.android.qns, as in
+         stock's product RRO. It picks cellular or IWLAN for IMS, which Wi-Fi calling needs;
+         at priority 100 a package that isn't installed here overrode stock's value. -->
+    <string name="config_qualified_networks_service_package" translatable="false">com.android.qns</string>
+    <string-array name="config_serviceStateLocationAllowedPackages">
+        <item>com.android.phone</item>
+        <item>com.android.imsstack</item>
+    </string-array>
+    <bool name="config_smma_notification_supported_over_ims">true</bool>
+    <bool name="config_smppsim_response_via_ims">true</bool>
+    <bool name="config_stk_sms_send_support">true</bool>
+</resources>
