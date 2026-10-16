@@ -1,0 +1,8 @@
+# Stock's domains for the modem, satellite and eSIM apps this build ships.
+#
+# GRIL, the RIL extension and modem.pms are re-signed here with the platform key, where
+# stock signs them with keys of Google's own. So they carry seinfo=platform, and an entry
+# without a seinfo loses to the generic seinfo=platform -> platform_app one: seinfo ranks
+# above the package name. Stock matches modem.pms on seinfo=pms.
+# Stock matches ImsStack as the radio user. Ours is built from source and runs as an
+# ordinary app.
