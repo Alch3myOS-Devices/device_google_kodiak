@@ -37,7 +37,13 @@ PRODUCT_PRODUCT_PROPERTIES += \
     persist.bluetooth.sw_offload=true \
     bluetooth.device_id.product_id=16668 \
     bluetooth.profile.tmap.broadcast_media_receiver.enabled=true \
-    ro.build.device_family=PKK4CGY44CS49YI4
+    ro.build.device_family=PKK4CGY44CS49YI4 \
+    ro.alch3my.maintainer=Pyrtle93 \
+    ro.alch3my.maintainer.url=https://t.me/PyrtlesPixels
+
+# Alch3myOS About phone
+PRODUCT_PACKAGES += \
+    Alch3mySettingsKodiak
 
 # The three vendor.*.modules/devices.ready properties gate the init blocks incl. the
 # vibrator HAL; without them system_server waits on IVibratorManager forever.
