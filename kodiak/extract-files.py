@@ -4,6 +4,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.extract import extract_fns_user_type
+from extract_utils.extract_pixel import (
+    extract_pixel_factory_image,
+    extract_pixel_firmware,
+    pixel_factory_image_regex,
+    pixel_firmware_regex,
+)
 from extract_utils.fixups_blob import blob_fixups_user_type
 from extract_utils.fixups_lib import (
     lib_fixup_remove_arch_suffix,
@@ -52,6 +59,11 @@ lib_fixups: lib_fixups_user_type = {
 # Blob fixups are discovered during bring-up, not guessed up front.
 blob_fixups: blob_fixups_user_type = {}
 
+extract_fns: extract_fns_user_type = {
+    pixel_factory_image_regex: extract_pixel_factory_image,
+    pixel_firmware_regex: extract_pixel_firmware,
+}
+
 module = ExtractUtilsModule(
     "kodiak",
     "google",
@@ -63,6 +75,8 @@ module = ExtractUtilsModule(
     # reads them, so without the data the framework applies no carrier config at all and
     # every value falls back to its AOSP default, including carrier_volte_available_bool.
     add_generated_carriersettings_file=True,
+    add_firmware_proprietary_file=True,
+    extract_fns=extract_fns,
 )
 
 module.add_generated_proprietary_file(
