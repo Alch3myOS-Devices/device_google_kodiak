@@ -11,7 +11,10 @@ from extract_utils.extract_pixel import (
     pixel_factory_image_regex,
     pixel_firmware_regex,
 )
-from extract_utils.fixups_blob import blob_fixups_user_type
+from extract_utils.fixups_blob import (
+    blob_fixup,
+    blob_fixups_user_type,
+)
 from extract_utils.fixups_lib import (
     lib_fixup_remove_arch_suffix,
     lib_fixups,
@@ -57,7 +60,14 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 # Blob fixups are discovered during bring-up, not guessed up front.
-blob_fixups: blob_fixups_user_type = {}
+blob_fixups: blob_fixups_user_type = {
+    "vendor/etc/bluetooth/bt_vendor_overlay.conf": blob_fixup().regex_replace(
+        r"BqrEventMaskValueUpdate\s*=\s*\d+", "BqrEventMaskValueUpdate = 0"
+    ),
+    "vendor/etc/bluetooth/hal_config.json": blob_fixup().regex_replace(
+        r'"low_power_mode_enabled":\s*true', '"low_power_mode_enabled": false'
+    ),
+}
 
 extract_fns: extract_fns_user_type = {
     pixel_factory_image_regex: extract_pixel_factory_image,
