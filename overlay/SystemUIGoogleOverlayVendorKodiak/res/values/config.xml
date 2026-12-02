@@ -33,4 +33,5 @@
     <dimen name="keyguard_carrier_text_margin">70.000000px</dimen>
     <item name="pixel_pitch" type="dimen" format="float">52.28</item>
     <dimen name="status_bar_padding_top">1.000000dp</dimen>
+    <string name="proximity_sensor_type" translatable="false">android.sensor.proximity</string>
 </resources>
