@@ -53,3 +53,7 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
 
 # Vendor properties recovered from stock. Without ro.hardware.egl there is no display.
 include device/google/kodiak/vendor_props.mk
+
+# ALCH3MY_SENSORS_FIX
+PRODUCT_COPY_FILES += \
+    device/google/kodiak/init.alch3my_sensors_fix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.alch3my_sensors_fix.rc

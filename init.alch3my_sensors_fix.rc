@@ -1,0 +1,14 @@
+on post-fs-data
+    mkdir /data/vendor/sensors 0770 system system
+
+on property:init.svc.zygote=restarting
+    restart vendor.sensors-hal-multihal
+
+service vendor.sensors-hal-multihal /vendor/bin/hw/android.hardware.sensors-service.multihal
+    override
+    class hal
+    user system
+    group system wakelock context_hub input uhid audio
+    task_profiles ServiceCapacityLow
+    capabilities BLOCK_SUSPEND
+    rlimit rtprio 10 10
