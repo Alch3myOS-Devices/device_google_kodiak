@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_qualified_networks_service_package">com.google.android.telephony.qualifiednetworksservice</string>
+    <string-array name="config_serviceStateLocationAllowedPackages">
+        <item>com.android.phone</item>
+        <item>com.android.imsstack</item>
+    </string-array>
+    <bool name="config_smma_notification_supported_over_ims">true</bool>
+    <bool name="config_smppsim_response_via_ims">true</bool>
+    <bool name="config_stk_sms_send_support">true</bool>
+</resources>

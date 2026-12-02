@@ -17,3 +17,7 @@ persist.sys.hdcp_checking     u:object_r:usb_control_prop:s0 exact string
 setupwizard.feature.provisioning_profile_mode    u:object_r:setupwizard_feature_prop:s0
 
 # These two come from stock's newer AOSP base, which ours predates. vendor_init sets both.
+
+# Two properties the platform policy here doesn't label
+audio.camerasound.locale.enabled                    u:object_r:audio_prop:s0
+ro.egl.blobcache.multifile_dir_suffix               u:object_r:graphics_config_prop:s0

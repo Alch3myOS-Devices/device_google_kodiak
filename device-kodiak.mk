@@ -57,3 +57,12 @@ include device/google/kodiak/vendor_props.mk
 # ALCH3MY_SENSORS_FIX
 PRODUCT_COPY_FILES += \
     device/google/kodiak/init.alch3my_sensors_fix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.alch3my_sensors_fix.rc
+
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworkResOverlayKodiak \
+
+# Device-specific IMS & Framework RROs
+PRODUCT_PACKAGES += \
+    FrameworkResOverlayKodiak \
+    TeleServiceOverlayKodiak
