@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Alch3myOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Settings > Battery information: the rated capacity Google advertises, in mAh. -->
+    <integer name="config_battery_rated_capacity_mah">5100</integer>
+</resources>

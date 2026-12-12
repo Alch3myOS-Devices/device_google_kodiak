@@ -6,7 +6,7 @@
      that energy between apps.
 -->
 <device name="Android">
-  <item name="battery.capacity">5115</item>
+  <item name="battery.capacity">5100</item>
   <item name="cpu.suspend">1.0</item>
   <item name="cpu.idle">4.0</item>
   <item name="cpu.active">10.0</item>
